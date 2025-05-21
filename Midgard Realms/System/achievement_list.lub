@@ -1,0 +1,254 @@
+achievement_tbl = {
+
+	[240050] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Aventureiro Iniciante",
+		content = {
+			summary = "Começo de uma jornada emocionante!",
+			details = "Representa o começo de uma jornada emocionante e desafiadora, cheia de descobertas e aprendizados.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 1 e 10 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1050,
+		},
+		score = 10,
+	},
+	[240051] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Explorador Destemido",
+		content = {
+			summary = "Sempre disposto a explorar o mundo!",
+			details = "O Explorador é movido pela curiosidade e desejo de conhecer o mundo, sem temer o desconhecido. Sua determinação e ousadia inspiram outros a se aventurarem.",		},
+		resource = {
+			[1] = {
+				text = "Tem entre 11 e 30 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1051,
+		},
+		score = 10,
+	},
+	[240052] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Caçador de Tesouros",
+		content = {
+			summary = "Busca por aventuras e descoberta!",
+			details = "E um título que representa a busca por aventuras e a descobertas de relíquias se dedica a buscar tesouros e relíquias antigas, em lugares remotos ou pouco explorados.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 31 e 50 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1052,
+		},
+		score = 10,
+	},
+	[240053] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Desafiador dos Limites",
+		content = {
+			summary = "Movido pela ambição e pela busca por novas conquistas.",
+			details = "Destemido e corajoso, sempre em busca de novos desafios e oportunidades para superar seus próprios limites.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 51 e 70 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1053,
+		},
+		score = 10,
+	},
+	[240054] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Conquistador Andante",
+		content = {
+			summary = "Viajando pelo mundo, o conquistador enfrenta o desconhecido!",
+			details = "Viajando pelo mundo para explorar novas terras e historias,uma busca incansável por conhecimento e a paixão pela aventura.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 71 e 100 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1054,
+		},
+		score = 10,
+	},
+	[240055] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Herói da Aventura",
+		content = {
+			summary = "Coragem, determinação e habilidade!!",
+			details = "Um verdadeiro herói para aqueles que buscam emoções fortes e desafios emocionantes.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 101 e 150 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1055,
+		},
+		score = 10,
+	},
+	[240056] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Domador de Feras",
+		content = {
+			summary = "Coragem, paciência e habilidade",
+			details = "é capaz de realizar feitos que a maioria das pessoas consideraria impossíveis!",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 101 e 150 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1056,
+		},
+		score = 10,
+	},
+	[240057] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Lenda da Exploração",
+		content = {
+			summary = "Revelar segredos desconhecidos do mundo.",
+			details = "Seu nome é conhecido em todos os cantos do mundo, inspirando outros a seguirem seus passos e a se tornarem exploradores destemidos.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 151 e 250 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1057,
+		},
+		score = 10,
+	},
+	[240058] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Guardião da Aventura",
+		content = {
+			summary = "Guerreiro poderoso e sábio.",
+			details = "Seu dever é proteger o mundo dos perigos que ameaçam sua paz e equilíbrio, enfrentando monstros temíveis, desvendando mistérios antigos e combatendo poderosos inimigos.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem entre 251 e 499 resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1058,
+		},
+		score = 10,
+	},
+	[240059] = {
+		UI_Type = 0,
+		group = "JOB_CHANGE",
+		major = 1,
+		minor = 0,
+		title = "Mestre dos Mundos",
+		content = {
+			summary = "Seu nome sera eternizado!",
+			details = "Sua sabedoria é vasta e seu conhecimento de criaturas místicas e lendárias é incomparável.",
+		},
+		resource = {
+			[1] = {
+				text = "Tem 500+ resetes no personagem",
+			},
+		},
+		reward = {
+			title = 1059,
+		},
+		score = 10,
+	}
+}
+
+function main()
+	for achieveID, achieveInfo in pairs(achievement_tbl) do
+		result, msg = InsertAchieveInfo(achieveID, achieveInfo.title, achieveInfo.content.summary, achieveInfo.content.details, achieveInfo.score)
+		if not result then
+			return false, msg
+		end
+		if nil ~= achieveInfo.resource then
+			for index, resource in ipairs(achieveInfo.resource) do
+				if nil ~= resource.shortcut then
+					shortcut = resource.shortcut
+				else
+					shortcut = -1
+				end
+				if 0 == achieveInfo.UI_Type then
+					result, msg = InsertAchieveResource(achieveID, resource.text, 0, shortcut)
+				elseif 1 == achieveInfo.UI_Type then
+					result, msg = InsertAchieveResource(achieveID, resource.text, resource.count, shortcut)
+				end
+				if not result then
+					return false, msg
+				end
+			end
+		end
+		if nil ~= achieveInfo.reward then
+			if nil ~= achieveInfo.reward.item then
+				result, msg = InsertAchieveRewardItem(achieveID, achieveInfo.reward.item)
+			end
+			if nil ~= achieveInfo.reward.title then
+				result, msg = InsertAchieveRewardTitle(achieveID, achieveInfo.reward.title)
+				if not result then
+					return false, msg
+				end
+			end
+			if nil ~= achieveInfo.reward.buff then
+				result, msg = InsertAchieveRewardBuff(achieveID, achieveInfo.reward.buff)
+				if not result then
+					return false, msg
+				end
+			end
+		end
+		result, msg = InsertAchieveUIType(achieveID, achieveInfo.UI_Type, achieveInfo.group)
+		if not result then
+			return false, msg
+		end
+		result, msg = SetAchieveIDByTab(achieveID, achieveInfo.major, achieveInfo.minor)
+		if not result then
+			return false, msg
+		end
+	end
+	return true, "good"
+end
