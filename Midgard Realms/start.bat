@@ -1,0 +1,1 @@
+start devmode.exe -t:teste teste -1rag1
