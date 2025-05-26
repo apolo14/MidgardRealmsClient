@@ -456447,11 +456447,11 @@ costume = false,
 			{	
 				[=[Item not identified,use [Magnifier] to appraise.]=],
 			},	
-			identifiedDisplayName = [=[Corrode Garden Knife]=],	
+			identifiedDisplayName = [=[Corrode¥° Garden ¥°Knife]=],	
 			identifiedResourceName = [=[Rotten_Garden_knife]=],	
 			identifiedDescriptionName =	
 			{	
-				[=[A garden knife with a rusty blade. It looks dangerous due to the deadly poison, so be careful.]=],
+				[=[A ¥° garden knife with a rusty blade. It looks dangerous due to the deadly poison, so be careful.]=],
 				[=[------------------------]=],
 				[=[Matk +190.]=],
 				[=[Has a chance to auto-cast Killing Cloud level 1 when dealing melee physical damage.]=],

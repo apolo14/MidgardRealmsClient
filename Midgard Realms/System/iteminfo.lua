@@ -14,7 +14,7 @@ function add_url()
 end
 
 function main()
-	IInfo = {"System.iro_iteminfo", "System.itemInfoALL_merge_kr", "System.import_iteminfo", "System.ultimate_itemInfo"}
+	IInfo = {"System.ultimate_itemInfo", "System.itemInfoALL_merge_kr", "System.iro_iteminfo", "System.import_iteminfo"}
 	-- Example!
 	-- IInfo = {"System.import_iteminfo","System.kro_iteminfo5","System.kro_iteminfo4","System.kro_iteminfo3","System.kro_iteminfo2","System.kro_iteminfo1","System.kro_iteminfo"}
 	ItemList = {}

@@ -1334,18 +1334,18 @@ A reserva de %s para o Calabouço Dimensional foi cancelada.#
 Falha ao criar o Calabouço Dimensional de %s. Tente novamente.#
 Esta habilidade não pode ser utilizada nesta área.#
 Este item não pode ser utilizado nesta área.#
-Calabouço Dimensional#
-%s aguardando#
-%s disponível#
-%s em progresso#
-Ninguém adentrou o Calabouço Dimensional em sua duração; o calabouço desapareceu.#
+»»Calabouço Dimensional««#
+%s#
+%s#
+%s#
+Ninguém adentrou o Calabouço Dimensional em sua duração, o calabouço desapareceu.#
 Por favor, registre-se novamente para jogar neste calabouço.#
 Sua posição na fila de espera: ^FF0000%d^000000#
-O calabouço solicitado será removido se você não adentrá-lo em ^FF0000%s^000000.#
-Tempo limite da missão:#
+A passagem para o calabouço será fechada em ^FF0000%s^000000.#
+Tempo limite da missão vai até:#
 A reserva do Calabouço Dimensional foi cancelada.#
-A duração do Calabouço Dimensional expirou; ela foi destruída.#
-O tempo limite para entrar no Calabouço Dimensional expirou; a entrada foi destruída.#
+A duração do Calabouço Dimensional expirou, ele foi destruído.#
+O tempo limite para entrar no Calabouço Dimensional expirou, a entrada foi destruída.#
 O Calabouço Dimensional foi removido.#
 Um erro de sistema ocorreu no Calabouço Dimensional. Por favor, feche completamente o jogo e volte para continuar.#
 Você não pode usar o slot selecionado.#
@@ -1559,8 +1559,8 @@ O registro foi cancelado devido a condições irregulares#
 O registro foi cancelado devido a um erro#
 Habilidade associada a [%s]#
 Habilidade associada a outra habilidade#
-Necessita de %d Esperas Espirituais#
-Necessita Esferas Espirituais#
+Habilidade Falhou#
+Habilidade Falhou#
 Você não pode criar mais Runas do que a quantidade máxima#
 Não pode receber a lista de Campos de Batalha. Tente novamente mais tarde#
 Nível não é suficiente#
@@ -1921,7 +1921,7 @@ Quando morreu#
 Quando convidado a um grupo#
 Recolher item#
 Acima de 85% do peso#
-Qualquer trabalho em andamento (Diálogo de npc, Fabricação...) saia e tente novamente#
+Há uma ação em andamento (Diálogo de npc, Fabricação...), espere ou saia e tente novamente#
 Durante %.2f minutos, a quantidade de Job EXP recebida ao derrotar monstros será de %d vezes#
 SaveData_ExMacro %d#
 As configurações para [%s] são armazenadas em#
@@ -3248,7 +3248,7 @@ Este item foi destruído.#
 Todas os atribtos foram reduzidas.#
 A redução de todos os atributos foi desativado.#
 A senha é de 8 dígitos.#
-Midgard Realms#
+Bem Vindo!#
 Conta integrada#
 Atualmente serviço está sob manutenção.#
 Digite um termo de pesquisa#
@@ -3268,7 +3268,7 @@ O armazém do servidor só pode armazenar itens de inventário.#
 Você não pode armazenar o ovo bonito do animal de estimação no armazém do servidor.#
 Não é possível armazenar o item Forjado no Armazém do Servidor.#
 %s não pode ser armazenado.#
-O dungeon da instância foi destruído#
+Encerrar#
 [%s] atualizou com sucesso um equipamento, [+%d %s] obitido.#
 [%s] falhou em atualizar [+%d %s].#
 Você pode deixar uma grupo após a delegação.#
@@ -3328,9 +3328,9 @@ DIGITE ENTRADA DO ERRO#
 ERRO NA DATABASE#
 ERRO DE SISTEMA#
 %s#
-Pagamento#
+      Escolha o Pagamento#
 Este não é um mapa inicializável.#
-É um mapa finalizável.#
+    Teleporte indisponível.#
 Não há itens suficientes.#
 Por favor, insira uma linha sem quebras de linha.#
 Nomes com palavrões não podem ser registrados.#
