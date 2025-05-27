@@ -1,8 +1,0 @@
-IT_NONE = 0
-IT_BMP = 1
-IT_SPRITE = 2
-IT_SIGNBOARD = 3
-SignBoardList = {
-	{ "Default", 157, 278, 0, IT_BMP, "collection\\²É°¡Áö.bmp", "Entrada não permitida", "#0x009EBDFF" },
-	{ "tra_fild", 114, 80, 0, IT_BMP, "information\\over_kafra.bmp" }
-}

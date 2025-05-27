@@ -424,7 +424,7 @@ Fant.#
 Maldito#
 Você ainda não pode criar itens.#
 Lista de itens que você pode fazer#
- #
+Criar#
  - Materiais#
 Falha ao criar item.#
 Item criado com sucesso.#
@@ -448,7 +448,7 @@ Bi#
 Trip#
 Quád#
 Seu acesso está bloqueado até %s. Acesse o site e consulte a lista de punidos para mais informações.#
- #
+de#
  Flamejante#
  Glacial#
  Trovejante#
@@ -504,7 +504,7 @@ Você não pode sair agora. Tente novamente em 10 segundos.#
 Posição#
 Classe#
 Nota#
-  %#
+EXP#
 Pts Doados#
 Sair do Clã #
 Expulsar#
@@ -654,13 +654,13 @@ Arma destruída.#
 Arma de volta ao normal.#
 Invisibilidade iniciada.#
 Invisibilidade cancelada.#
-Sorry. It is delayed due to the process of payment. Please re-connect in a minute.#
+N/A#
 Você deve desequipar as flechas/balas/shurikens primeiro.#
 Lista de Flechas#
 Lista do Carrinho#
 Você deve ter um carrinho.#
 Você não pode abrir uma janela de chat.#
-Registering an account is the first step to accessing the game. Do you want to visit the registration page now?#
+N/A#
 Você não pode usar este item enquanto estiver sentado.#
 Você está sendo punido, não poderá usar habilidades e chat por %d minutos.#
 Você já pode usar habilidades e chat.#
@@ -675,11 +675,11 @@ Baixa#
 Normal#
 Alta#
 Desconhecida#
-Your account has play time of %d day %d hour %d minute.#
-Your account is already connected to account server.#
-Your account has play time of %d hour %d minute.#
-Your account is a free account.#
-This account can't connect the Sakray server.#
+Sem mensagens#
+Sem mensagens#
+Sem mensagens#
+Sem mensagens#
+Sem mensagens#
 O nome de seu bichinho de estimação deve ter 23 caracteres ou menos#
 Você pode mudar o nome de seu bichinho de estimação apenas uma vez. O nome de seu bichinho de estimação será mudado para ^0000ff^0000ff %s^000000^000000. Deseja continuar?#
 /font#
@@ -3014,13 +3014,13 @@ Personagem excluído#
 Você não pode usar o banco enquanto refina. O Banco fechou.#
 Você não pode usar o banco enquanto refinando.#
 O item se vincula para configurar o equipamento.#
-Normal#
+Human#
 Espadachim, Mago, Mercador, Noviço, Gatuno, Arqueiro#
-Difícil#
+Doram#
 Espadachim, Mago, Mercador, Noviço, Gatuno, Arqueiro#
-[MODO NORMAL] Raça dominante de Rune Midgard. Potencial ilimitado. Excelente adaptabilidade para resolver problemas.#
-[MODO DIFÍCIL] Raça dominante de Rune Midgard. Potencial ilimitado. Excelente adaptabilidade para resolver problemas.#
-Possession limit is over 70%, or you have less than 10 free inventory space.#
+A raça com maior presença em Rune-Midgard. São muito talentosos e adaptáveis.#
+Os Doram são seres curiosos por natureza e possuem uma personalidade radiante.#
+Você está acima do limite de peso ou você não tem mais de 10 espaços livres no inventário.#
 C#
 C#
 Outro trabalho está em andamento.#
@@ -3248,7 +3248,7 @@ Este item foi destruído.#
 Todas os atribtos foram reduzidas.#
 A redução de todos os atributos foi desativado.#
 A senha é de 8 dígitos.#
-Bem Vindo!#
+Midgard Realms#
 Conta integrada#
 Atualmente serviço está sob manutenção.#
 Digite um termo de pesquisa#
@@ -3412,7 +3412,7 @@ Tempo de entrada#
 Memorizar#
 Senha#
 Usuário#
-Cadastre-se#
+Registro#
 Aprendiz#
 Super Aprendiz#
 Falha ao registrar.#
@@ -3429,7 +3429,7 @@ Bloqueou todos os bate-papos e sussurros para todas as pessoas#
 Falha ao bloquear todos os bate-papos e sussurros para todas as pessoas#
 Permitiu todos os bate-papos e sussurros para todas as pessoas#
 Falha ao permitir que todos os bate-papos e sussurros para todas as pessoas#
-Abertura#
+Servidor#
 Você deseja retornar à tela de login?#
 STR e ATK aumentada.#
 STR, INT, DEX e HIT aumentada.#
